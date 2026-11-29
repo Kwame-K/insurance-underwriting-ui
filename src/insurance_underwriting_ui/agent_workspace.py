@@ -275,7 +275,7 @@ def _agent_tab(agent: str) -> None:
         example = "Afficher la fréquence des sinistres par province en 2024 et 2025."
     else:
         url = service_url("KNOWLEDGE_AGENT_BASE_URL", 8001)
-        example = "Quelles sont les exigences de MFA pour la souscription cyber ?"
+        example = "Quelles sont les exigences d’authentification multifacteur pour la souscription cyber ?"
 
         selected_mode = st.radio(
             "Mode RAG",
